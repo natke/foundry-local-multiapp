@@ -1,0 +1,10 @@
+  [mem @ startup         ] model process (pid=13645):    64.0 MB
+Registering execution providers...
+Starting Foundry Local web service...
+[FL-WEB-SERVICE] ['http://127.0.0.1:55000']
+  [mem @ after_web_start ] model process (pid=13645):   138.0 MB
+Loading qwen2.5-7b...
+  [mem @ after_model_load] model process (pid=13645):  2594.8 MB
+Model loaded.
+Server ready. Waiting for external client requests.
+Press Ctrl+C to shut down.

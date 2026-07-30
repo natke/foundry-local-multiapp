@@ -1,0 +1,5 @@
+.foundry_local_data/
+.venv/
+__pycache__/
+*.pyc
+Library/
